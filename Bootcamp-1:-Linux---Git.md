@@ -25,3 +25,5 @@ This will initialize the a virtual machine called ‘HCS’ in the main selectio
 
 Media Source: Location of ISO file.
 This will launch you into the Ubuntu OS install screen. Click ‘Install Ubuntu’ and configure your new operating system to your liking!
+
+Choose Install Ubuntu.
