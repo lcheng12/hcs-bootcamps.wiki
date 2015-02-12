@@ -1,4 +1,5 @@
-# Linux VM Setup (Adopted from Kenny's past bootcamps)
+# Linux VM Setup 
+(Adopted from Kenny's past bootcamps)
 ## Note about Virtual Machines
 Windows does not follow the standard UNIX conventions that most developers use (and us in these bootcamps). In order to standardize the developer environment, we recommend that Windows users install a Linux virtual machine. The simplest way of doing this would be to download Virtual Box and then run Ubuntu on it. However, if you feel comfortable, you can also partition your hard-drive and dual-boot your laptop to have the option to boot Ubuntu as well.
 
