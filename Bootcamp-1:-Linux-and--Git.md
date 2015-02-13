@@ -1,3 +1,7 @@
+# Slides
+[Linux](http://goo.gl/utSlEl)
+[Git](https://docs.google.com/a/college.harvard.edu/presentation/d/1B9VhjfZ21uMpj9eiipqIEEcFeEIIA0U6ZoP7LTulAK0/edit#slide=id.p)
+
 # Linux VM Setup 
 (Adopted from Kenny's past bootcamps)
 ## Note about Virtual Machines
